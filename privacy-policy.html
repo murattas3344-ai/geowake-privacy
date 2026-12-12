@@ -1,0 +1,293 @@
+<!DOCTYPE html>
+<html lang="tr">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>GeoWake — Gizlilik Politikası / Privacy Policy</title>
+  <style>
+    :root {
+      --bg: #0b0f19;
+      --card: #131926;
+      --border: #232c40;
+      --text: #eef2ff;
+      --muted: #9aa5be;
+      --accent: #3b82f6;
+      --accent-soft: rgba(59, 130, 246, 0.14);
+      --ok: #22c55e;
+    }
+    @media (prefers-color-scheme: light) {
+      :root {
+        --bg: #f4f6fb;
+        --card: #ffffff;
+        --border: #dde3f0;
+        --text: #111827;
+        --muted: #4b5563;
+        --accent: #1d4ed8;
+        --accent-soft: rgba(29, 78, 216, 0.10);
+        --ok: #15803d;
+      }
+    }
+    * {
+      box-sizing: border-box;
+    }
+    body {
+      margin: 0;
+      font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, Helvetica, Arial, sans-serif;
+      background: var(--bg);
+      color: var(--text);
+      line-height: 1.65;
+      padding: 20px 14px 56px;
+    }
+    .container {
+      max-width: 820px;
+      margin: 0 auto;
+    }
+    header {
+      background: var(--card);
+      border: 1px solid var(--border);
+      border-radius: 20px;
+      padding: 24px 22px;
+      margin-bottom: 18px;
+    }
+    .brand {
+      display: inline-block;
+      font-size: 0.82rem;
+      font-weight: 700;
+      letter-spacing: 0.04em;
+      text-transform: uppercase;
+      color: var(--accent);
+      background: var(--accent-soft);
+      padding: 5px 12px;
+      border-radius: 999px;
+      margin-bottom: 10px;
+    }
+    h1 {
+      margin: 0 0 8px;
+      font-size: 1.65rem;
+      line-height: 1.25;
+    }
+    .meta {
+      margin: 0;
+      font-size: 0.92rem;
+      color: var(--muted);
+    }
+    .lang-bar {
+      display: flex;
+      gap: 8px;
+      flex-wrap: wrap;
+      margin-top: 16px;
+    }
+    .lang-btn {
+      appearance: none;
+      border: 1px solid var(--border);
+      background: transparent;
+      color: var(--text);
+      padding: 10px 16px;
+      min-height: 44px;
+      border-radius: 12px;
+      font-size: 0.95rem;
+      font-weight: 600;
+      cursor: pointer;
+      transition: background 0.15s ease, border-color 0.15s ease;
+    }
+    .lang-btn[aria-pressed="true"] {
+      background: var(--accent);
+      border-color: var(--accent);
+      color: #ffffff;
+    }
+    section.policy-card {
+      background: var(--card);
+      border: 1px solid var(--border);
+      border-radius: 20px;
+      padding: 24px 22px;
+      margin-bottom: 18px;
+    }
+    .highlight {
+      border-left: 4px solid var(--ok);
+      background: var(--accent-soft);
+      padding: 14px 16px;
+      border-radius: 12px;
+      margin: 14px 0 18px;
+      font-weight: 500;
+    }
+    h2 {
+      font-size: 1.28rem;
+      margin-top: 0;
+      margin-bottom: 12px;
+    }
+    h3 {
+      font-size: 1.06rem;
+      margin-top: 22px;
+      margin-bottom: 8px;
+      color: var(--accent);
+    }
+    p, ul {
+      margin: 8px 0 12px;
+    }
+    ul {
+      padding-left: 20px;
+    }
+    li {
+      margin-bottom: 6px;
+    }
+    .hidden {
+      display: none;
+    }
+    footer {
+      text-align: center;
+      color: var(--muted);
+      font-size: 0.88rem;
+      margin-top: 24px;
+    }
+    code {
+      font-family: ui-monospace, SFMono-Regular, Menlo, Consolas, monospace;
+      font-size: 0.88em;
+      background: var(--accent-soft);
+      padding: 2px 6px;
+      border-radius: 6px;
+    }
+  </style>
+</head>
+<body>
+  <div class="container">
+    <header>
+      <span class="brand">GeoWake Android App</span>
+      <h1>Gizlilik Politikası · Privacy Policy</h1>
+      <p class="meta">Son Güncelleme / Last Updated: 2026-12-12</p>
+      <div class="lang-bar" role="group" aria-label="Language selector">
+        <button type="button" class="lang-btn" id="btn-both" aria-pressed="true" onclick="setLang('both')">TR + EN (Tümü / Both)</button>
+        <button type="button" class="lang-btn" id="btn-tr" aria-pressed="false" onclick="setLang('tr')">Türkçe</button>
+        <button type="button" class="lang-btn" id="btn-en" aria-pressed="false" onclick="setLang('en')">English</button>
+      </div>
+    </header>
+
+    <!-- TÜRKÇE BÖLÜM -->
+    <section class="policy-card" id="section-tr" lang="tr">
+      <h2>Gizlilik Politikası (Türkçe)</h2>
+      <div class="highlight">
+        <strong>Özet Beyan:</strong> GeoWake, belirlediğiniz hedefe yaklaştığınızda uygulama kapalıyken veya kullanılmıyorken bile alarmı çalabilmek için konum verinizi yalnızca cihaz içinde işler; kendi sunucusuna göndermez, reklam ağlarıyla veya üçüncü taraflarla paylaşmaz ve satmaz.
+      </div>
+
+      <h3>1. Genel Bakış</h3>
+      <p>
+        GeoWake; toplu taşıma veya seyahat sırasında seçtiğiniz durağa/hedefe (300 m – 50 km yarıçap içinde) yaklaştığınızda sizi uyandıran konum tabanlı varış alarmı, matematik/sallama görevli saat alarmları ve şekerleme zamanlayıcısı sunan reklamsız bir mobil uygulamadır. Kullanıcı hesabı veya üyelik gerektirmez.
+      </p>
+
+      <h3>2. Konum ve Arka Plan Konum Verisi</h3>
+      <ul>
+        <li><strong>Cihaz İçi İşleme:</strong> Ön plan (<code>ACCESS_FINE_LOCATION</code>, <code>ACCESS_COARSE_LOCATION</code>) ve arka plan konum izni (<code>ACCESS_BACKGROUND_LOCATION</code>) yalnızca siz bir varış alarmı başlattığınızda hedef koordinata kalan mesafeyi telefonunuzun içinde hesaplamak için kullanılır.</li>
+        <li><strong>Arka Plan Çalışması:</strong> Yolculuk sırasında ekran kapandığında veya başka bir uygulamaya geçtiğinizde kesintisiz mesafe takibi, görünür bir sistem bildirimi (ön plan servisi) eşliğinde sürdürülür. Alarm durdurulduğunda veya takip iptal edildiğinde konum dinlemesi derhal sonlandırılır.</li>
+        <li><strong>Sunucusuz Mimari:</strong> Canlı GPS konum geçmişiniz geliştiriciye ait herhangi bir sunucuya iletilmez, kaydedilmez ve üçüncü taraflarla paylaşılmaz.</li>
+      </ul>
+
+      <h3>3. Harita Karoları ve Yer Arama (OpenStreetMap)</h3>
+      <ul>
+        <li>GeoWake, harita görünümü ve adres/durak araması için ücretsiz ve açık kaynaklı <strong>OpenStreetMap (OSM)</strong> altyapısını kullanır.</li>
+        <li>Haritayı görüntülediğinizde cihazınız harita karolarını doğrudan OpenStreetMap sunucularından (<code>tile.openstreetmap.org</code>) HTTPS üzerinden indirir.</li>
+        <li>Yalnızca arama çubuğuna bir yer adı yazdığınızda veya haritada bir noktaya dokunup yer adını çözmek istediğinizde ilgili arama metni ya da dokunulan noktanın koordinatı <strong>OpenStreetMap Nominatim</strong> (<code>nominatim.openstreetmap.org</code>) servisine HTTPS üzerinden gönderilir. Bu sorgulara hiçbir kişisel kimlik bilgisi eklenmez.</li>
+        <li>OpenStreetMap Vakfı gizlilik ilkeleri için: <a href="https://osmfoundation.org/wiki/Privacy_Policy" rel="noopener noreferrer" target="_blank" style="color: var(--accent);">osmfoundation.org/wiki/Privacy_Policy</a></li>
+      </ul>
+
+      <h3>4. Cihazda Saklanan Yerel Veriler</h3>
+      <p>
+        Kurduğunuz saat alarmları, kaydettiğiniz favori duraklar, isteğe bağlı hitap adınız, tema/ses tercihleri ve yolculuk sayacı yalnızca cihazınızın yerel uygulama depolama alanında (<code>SharedPreferences</code>) tutulur. Android sistem yedeklemesi cihazınızda açıksa işletim sistemi bu tercihleri kendi kişisel Google yedekleme alanınıza şifreli olarak yedekleyebilir.
+      </p>
+
+      <h3>5. Kullanılan Cihaz İzinleri ve Amaçları</h3>
+      <ul>
+        <li><strong>Konum &amp; Arka Plan Konumu:</strong> Yalnızca aktif varış alarmında hedefe kalan mesafeyi ölçmek ve yarıçapa girildiğinde alarmı tetiklemek için.</li>
+        <li><strong>Bildirimler &amp; Ön Plan Servisleri:</strong> Aktif takip sırasında kalan mesafeyi, şekerleme geri sayımını ve çalan alarm kontrollerini göstermek için.</li>
+        <li><strong>Tam Zamanlı Alarm &amp; Tam Ekran Bildirimi:</strong> Saat, şekerleme ve yedek alarmların kilit ekranında gecikmeden çalabilmesi için.</li>
+        <li><strong>Başlangıçta Çalışma (Boot Completed):</strong> Telefon yeniden başlatıldığında kurulu saat ve şekerleme alarmlarınızı yeniden zamanlamak için.</li>
+      </ul>
+
+      <h3>6. Reklam, Analitik ve Üçüncü Taraf SDK'lar</h3>
+      <p>
+        GeoWake içinde reklam SDK'sı, davranışsal izleme (tracking), profil çıkarma veya üçüncü taraf analitik aracı <strong>bulunmamaktadır</strong>.
+      </p>
+
+      <h3>7. Verilerin Silinmesi ve Kullanıcı Kontrolü</h3>
+      <p>
+        Tüm veriler cihazınızda tutulduğu için uygulama içinden alarmlarınızı, favori duraklarınızı ve yolculuk istatistiklerinizi dilediğiniz an silebilir; Android Ayarları &rarr; Uygulamalar &rarr; GeoWake menüsünden konum izinlerini geri çekebilir, uygulama verilerini temizleyebilir veya uygulamayı kaldırarak tüm yerel kayıtları kalıcı olarak silebilirsiniz.
+      </p>
+
+      <h3>8. Çocukların Gizliliği ve İletişim</h3>
+      <p>
+        GeoWake hiçbir yaş grubundan kişisel veri toplamaz. Gizlilik politikası veya destekle ilgili sorularınız için <a href="mailto:tarum3344@gmail.com" style="color: var(--accent);">tarum3344@gmail.com</a> e-posta adresi üzerinden bizimle iletişime geçebilirsiniz.
+      </p>
+    </section>
+
+    <!-- ENGLISH SECTION -->
+    <section class="policy-card" id="section-en" lang="en">
+      <h2>Privacy Policy (English)</h2>
+      <div class="highlight">
+        <strong>Summary Statement:</strong> GeoWake processes your location data strictly on your device to trigger your arrival alarm when approaching your chosen destination—even when the app is closed or not in use. Your location is never sent to developer servers, sold, or shared with third parties.
+      </div>
+
+      <h3>1. Overview</h3>
+      <p>
+        GeoWake is a free, ad-free Android utility offering a GPS destination arrival alarm (300 m to 50 km radius), smart clock alarms with math/shake wake-up tasks, and a power-nap timer. No user account or registration is required.
+      </p>
+
+      <h3>2. Location &amp; Background Location Data</h3>
+      <ul>
+        <li><strong>On-Device Processing:</strong> Foreground (<code>ACCESS_FINE_LOCATION</code>, <code>ACCESS_COARSE_LOCATION</code>) and background location permissions (<code>ACCESS_BACKGROUND_LOCATION</code>) are used exclusively to compute the real-time distance between your device and your selected destination while a location alarm is active.</li>
+        <li><strong>Background Execution:</strong> When your screen turns off or you switch apps during a trip, tracking runs via an explicit, visible Android foreground service notification. As soon as the alarm stops or tracking is cancelled, location updates cease immediately.</li>
+        <li><strong>No Developer Servers:</strong> GeoWake operates no backend tracking servers. Your live GPS coordinates and travel history never leave your device.</li>
+      </ul>
+
+      <h3>3. Map Tiles &amp; Place Search (OpenStreetMap)</h3>
+      <ul>
+        <li>GeoWake uses open-source <strong>OpenStreetMap (OSM)</strong> services for map rendering and address lookup.</li>
+        <li>When viewing the map, map tiles are fetched directly over HTTPS from OpenStreetMap tile servers (<code>tile.openstreetmap.org</code>).</li>
+        <li>Only when you actively search for a place or tap a point on the map to resolve its place name does the app send that search query or tapped coordinate over HTTPS to <strong>OpenStreetMap Nominatim</strong> (<code>nominatim.openstreetmap.org</code>). No personal identifiers are attached.</li>
+        <li>See the OpenStreetMap Foundation Privacy Policy: <a href="https://osmfoundation.org/wiki/Privacy_Policy" rel="noopener noreferrer" target="_blank" style="color: var(--accent);">osmfoundation.org/wiki/Privacy_Policy</a></li>
+      </ul>
+
+      <h3>4. Local Device Storage</h3>
+      <p>
+        Your clock alarms, saved favorite stops, optional greeting name, theme/sound settings, and trip scorecard are stored locally on your device in Android <code>SharedPreferences</code>. If Android Auto Backup is enabled on your phone, Android may back up these preferences to your personal Google Drive backup.
+      </p>
+
+      <h3>5. Permissions &amp; Purpose</h3>
+      <ul>
+        <li><strong>Location &amp; Background Location:</strong> Used solely during active arrival tracking to measure remaining distance and ring when entering your chosen radius.</li>
+        <li><strong>Notifications &amp; Foreground Services:</strong> Displays live remaining distance, nap countdowns, and alarm controls.</li>
+        <li><strong>Exact Alarms &amp; Full-Screen Intent:</strong> Ensures clock, nap, and backup alarms ring accurately over the lock screen.</li>
+        <li><strong>Receive Boot Completed:</strong> Reschedules enabled clock and nap alarms after a device reboot.</li>
+      </ul>
+
+      <h3>6. No Ads, No Analytics, No Tracking</h3>
+      <p>
+        GeoWake contains <strong>zero</strong> advertising SDKs, analytics trackers, crash- profiling trackers, or data brokers.
+      </p>
+
+      <h3>7. Data Deletion &amp; User Rights</h3>
+      <p>
+        Because all data resides locally on your phone, you can delete alarms, favorite places, or trip stats directly inside the app at any time. You can revoke permissions, clear app storage, or uninstall GeoWake via Android Settings &rarr; Apps &rarr; GeoWake to permanently erase all local data.
+      </p>
+
+      <h3>8. Children's Privacy &amp; Contact</h3>
+      <p>
+        GeoWake does not collect personal information from anyone, including children. For any privacy or support inquiries, please contact the developer at <a href="mailto:tarum3344@gmail.com" style="color: var(--accent);">tarum3344@gmail.com</a>.
+      </p>
+    </section>
+
+    <footer>
+      &copy; 2026 GeoWake · On-Device Privacy First · Map data &copy; OpenStreetMap contributors · Destek / Support: <a href="mailto:tarum3344@gmail.com" style="color: var(--accent);">tarum3344@gmail.com</a>
+    </footer>
+  </div>
+
+  <script>
+    function setLang(mode) {
+      var tr = document.getElementById('section-tr');
+      var en = document.getElementById('section-en');
+      tr.classList.toggle('hidden', mode === 'en');
+      en.classList.toggle('hidden', mode === 'tr');
+      document.getElementById('btn-both').setAttribute('aria-pressed', mode === 'both');
+      document.getElementById('btn-tr').setAttribute('aria-pressed', mode === 'tr');
+      document.getElementById('btn-en').setAttribute('aria-pressed', mode === 'en');
+    }
+  </script>
+</body>
+</html>
